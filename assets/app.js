@@ -53,14 +53,14 @@
     }
   }
 
-  /* CV slot: the download appears the moment the PDF exists at assets/cv/Emiel-Saad-CV.pdf */
+  /* CV slot: the download appears the moment the PDF exists at assets/cv/Emiel Halim Fahmy Saad - Updated CV.pdf */
   var cvs = document.querySelectorAll('[data-cv]');
   if (cvs.length) {
-    fetch('assets/cv/Emiel-Saad-CV.pdf', {method: 'HEAD'}).then(function(r){
+    fetch('assets/cv/Emiel%20Halim%20Fahmy%20Saad%20-%20Updated%20CV.pdf', {method: 'HEAD'}).then(function(r){
       if (!r || !r.ok) return;
       for (var c = 0; c < cvs.length; c++) {
-        cvs[c].setAttribute('href', 'assets/cv/Emiel-Saad-CV.pdf');
-        cvs[c].setAttribute('download', '');
+        cvs[c].setAttribute('href', 'assets/cv/Emiel%20Halim%20Fahmy%20Saad%20-%20Updated%20CV.pdf');
+        cvs[c].setAttribute('download', 'Emiel Halim Fahmy Saad - Updated CV.pdf');
         cvs[c].hidden = false;
       }
     }).catch(function(){});
