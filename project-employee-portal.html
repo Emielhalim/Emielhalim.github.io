@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employee Self-Service Portal | Emiel Halim Fahmy Saad</title>
+<meta name="description" content="A role-based employee self-service portal prototype for a collections call centre: eight roles, attendance, leave approvals, HR letters, IT ticketing and KPI modelling.">
+<meta name="theme-color" content="#FBFBF9">
+<meta name="author" content="Emiel Halim Fahmy Saad">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Employee Self-Service Portal | Emiel Halim Fahmy Saad">
+<meta property="og:description" content="A role-based employee self-service portal prototype for a collections call centre: eight roles, attendance, leave approvals, HR letters, IT ticketing and KPI modelling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script>document.documentElement.classList.add('js-anim');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="index.html">Emiel Saad <span>· Cairo</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+
+  <div class="wrap">
+    <div class="page-head">
+      <a class="back" href="projects.html">&larr; Projects</a>
+      <p class="eyebrow">Prototype</p>
+      <h1>Employee Self-Service Portal</h1>
+      <p class="lede">
+        A role-based employee self-service portal for a collections call centre, built to see what a simpler
+        internal workflow could look like. One single-page front end, eight roles from employee through team
+        leader to operations and IT, with each role seeing only what it needs.
+      </p>
+    </div>
+
+    <section class="row reveal" aria-labelledby="what">
+      <h2 id="what">What it does</h2>
+      <div class="prose stagger">
+        <p>
+          Eight roles, each with its own view of the same front end: an employee asks for leave or raises a ticket,
+          a team leader approves, operations sees the numbers, IT sees the queue. Nothing crosses a role boundary.
+        </p>
+        <p>
+          I built it to learn the rest of the stack: the state handling, the approval chains, and the modelling
+          behind the numbers a collections floor actually runs on.
+        </p>
+      </div>
+    </section>
+
+    <section class="row reveal" aria-labelledby="flows">
+      <h2 id="flows">Working flows</h2>
+      <ul class="flows stagger">
+        <li>Attendance check-in</li>
+        <li>Leave requests with a manager approval chain</li>
+        <li>HR letter requests</li>
+        <li>IT support ticketing</li>
+        <li>KPI modelling</li>
+        <li>Commission and salary modelling, with an admin-configurable exchange rate</li>
+      </ul>
+    </section>
+
+    <section class="row reveal" aria-labelledby="built">
+      <h2 id="built">How it's built</h2>
+      <div>
+        <ul class="stack stagger">
+          <li>HTML</li>
+          <li>JavaScript</li>
+          <li>No framework</li>
+          <li>No backend</li>
+          <li>Mock data</li>
+        </ul>
+        <div class="callout" style="margin-top:24px">
+          <p>
+            It runs in the browser on mock data: no backend, nothing connected to a real system.
+          </p>
+          <p class="fineprint">Under internal review at my employer, so there is no public link yet.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-next">
+      <div><span class="label">Next project</span><a href="project-home-lab.html">Home lab &rarr;</a></div>
+      <div><span class="label">Back</span><a href="projects.html">All projects</a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Emiel Halim Fahmy Saad</span>
+    <span>Helwan, Cairo, Egypt</span>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
