@@ -1,6 +1,6 @@
 /* Service worker for emielhalim.github.io
    Bump CACHE_VERSION whenever any page, stylesheet, script, portrait or icon changes. */
-var CACHE_VERSION = 'v1';
+var CACHE_VERSION = 'v2';
 var CACHE = 'emiel-site-' + CACHE_VERSION;
 var CV_CACHE = 'emiel-cv-' + CACHE_VERSION;
 var FONT_CACHE = 'emiel-fonts-' + CACHE_VERSION;
