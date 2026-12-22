@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Emiel Halim Fahmy Saad | IT Support",
-  "short_name": "Emiel Saad",
+  "name": "Emiel Halim Fahmy Portfolio",
+  "short_name": "Emiel's Portfolio",
   "description": "Hands-on IT support portfolio: Windows Server, Active Directory, Linux and routed networks built in a home lab, plus projects and contact.",
   "lang": "en",
   "dir": "ltr",
@@ -11,10 +11,28 @@
   "orientation": "portrait",
   "background_color": "#FBFBF9",
   "theme_color": "#1B4D5C",
-  "categories": ["portfolio", "business"],
+  "categories": [
+    "portfolio",
+    "business"
+  ],
   "icons": [
-    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
