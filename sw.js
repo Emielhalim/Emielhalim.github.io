@@ -1,9 +1,11 @@
 /* Service worker for emielhalim.github.io
-   Bump CACHE_VERSION whenever any page, stylesheet, script, portrait or icon changes. */
-var CACHE_VERSION = 'v2';
-var CACHE = 'emiel-site-' + CACHE_VERSION;
-var CV_CACHE = 'emiel-cv-' + CACHE_VERSION;
-var FONT_CACHE = 'emiel-fonts-' + CACHE_VERSION;
+   No version constant to bump by hand any more. Every same-origin file is
+   network-first: online, the visitor gets the current file from the server and
+   the cache is refreshed with it; offline, the cache answers. A new sw.js takes
+   over immediately instead of waiting for every tab to close. */
+
+var CACHE = 'emiel-site-v3';
+var FONT_CACHE = 'emiel-fonts-v3';
 
 var PRECACHE = [
   './',
@@ -26,13 +28,19 @@ var PRECACHE = [
 self.addEventListener('install', function (event) {
   event.waitUntil(
     caches.open(CACHE).then(function (cache) {
-      return cache.addAll(PRECACHE);
+      return Promise.all(PRECACHE.map(function (url) {
+        return fetch(url, { cache: 'reload' }).then(function (response) {
+          if (response && response.ok) return cache.put(url, response);
+        }).catch(function () { /* offline during install: keep what is cached */ });
+      }));
+    }).then(function () {
+      return self.skipWaiting();
     })
   );
 });
 
 self.addEventListener('activate', function (event) {
-  var keep = [CACHE, CV_CACHE, FONT_CACHE];
+  var keep = [CACHE, FONT_CACHE];
   event.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.map(function (key) {
@@ -58,26 +66,25 @@ function put(cacheName, request, response) {
   caches.open(cacheName).then(function (cache) { cache.put(request, copy); });
 }
 
-/* Network first: fresh copy when online, cached copy when not. */
+/* Ask the server, stepping around the browser's own HTTP cache so a file edited
+   a minute ago is never answered from a stale local copy. */
+function fetchFresh(request) {
+  try {
+    return fetch(request, { cache: 'no-cache' });
+  } catch (err) {
+    return fetch(request);
+  }
+}
+
+/* Network first, cache as the offline fallback. */
 function networkFirst(request, cacheName) {
-  return fetch(request).then(function (response) {
+  return fetchFresh(request).then(function (response) {
     if (response && (response.ok || response.type === 'opaque')) put(cacheName, request, response);
     return response;
   }).catch(function () {
     return fromCache(request).then(function (hit) {
       if (hit) return hit;
       throw new Error('offline and not cached: ' + request.url);
-    });
-  });
-}
-
-/* Cache first for the site's own static files. */
-function cacheFirst(request) {
-  return fromCache(request).then(function (hit) {
-    if (hit) return hit;
-    return fetch(request).then(function (response) {
-      if (response && response.ok) put(CACHE, request, response);
-      return response;
     });
   });
 }
@@ -100,26 +107,10 @@ self.addEventListener('fetch', function (event) {
   var url = new URL(request.url);
 
   if (url.origin === self.location.origin) {
-    /* The CV is never served stale: try the network first and only fall back to cache offline. */
-    if (url.pathname.indexOf('/assets/cv/') === 0) {
-      event.respondWith(networkFirst(request, CV_CACHE));
-      return;
-    }
-    /* Pages: network first so edits show up, cache when offline. */
-    if (request.mode === 'navigate') {
-      event.respondWith(
-        fetch(request).then(function (response) {
-          if (response && response.ok) put(CACHE, request, response);
-          return response;
-        }).catch(function () {
-          return fromCache(request).then(function (hit) {
-            return hit || caches.match('index.html');
-          });
-        })
-      );
-      return;
-    }
-    event.respondWith(cacheFirst(request));
+    event.respondWith(networkFirst(request, CACHE).catch(function () {
+      if (request.mode === 'navigate') return caches.match('index.html');
+      throw new Error('offline and not cached');
+    }));
     return;
   }
 
