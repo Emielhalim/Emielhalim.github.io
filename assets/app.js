@@ -66,3 +66,32 @@
     }).catch(function(){});
   }
 })();
+
+/* Service worker: installable app, offline copy of the site, clean updates. */
+(function(){
+  if (!('serviceWorker' in navigator)) return;
+  var hadController = !!navigator.serviceWorker.controller;
+  var reloading = false;
+
+  navigator.serviceWorker.addEventListener('controllerchange', function(){
+    if (!hadController || reloading) return;
+    reloading = true;
+    window.location.reload();
+  });
+
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('sw.js').then(function(reg){
+      function offerUpdate(worker){
+        if (!worker) return;
+        worker.addEventListener('statechange', function(){
+          if (worker.state === 'installed' && navigator.serviceWorker.controller) {
+            worker.postMessage({type: 'SKIP_WAITING'});
+          }
+        });
+      }
+      offerUpdate(reg.installing);
+      reg.addEventListener('updatefound', function(){ offerUpdate(reg.installing); });
+      reg.update().catch(function(){});
+    }).catch(function(){});
+  });
+})();
