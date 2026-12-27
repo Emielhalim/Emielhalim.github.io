@@ -857,3 +857,27 @@ img{max-width:100%}
   .work-card:hover .art__inner,.work-card:focus-within .art__inner{transform:scale(1);filter:none;opacity:1}
   .project-row .art__inner{transform:none;filter:none;opacity:1}
 }
+
+/* ---- contact icon buttons: the link, without printing its URL ---- */
+.contact-icons{display:flex;flex-wrap:wrap;gap:12px}
+.icon-btn{
+  width:54px;height:54px;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);
+  transition:color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.icon-btn svg{width:22px;height:22px;flex:none}
+.icon-btn:hover,.icon-btn:focus-visible{
+  color:var(--accent);border-color:var(--accent);text-decoration:none;
+  transform:translateY(-2px);box-shadow:0 10px 20px -16px rgba(14,18,20,.55);
+}
+@media (hover:none){
+  .icon-btn:hover{transform:none;box-shadow:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .icon-btn{transition:none}
+  .icon-btn:hover{transform:none}
+}
+@media (prefers-color-scheme:dark){
+  .icon-btn{background:var(--panel-2);border-color:var(--panel-line);color:var(--panel-ink)}
+  .icon-btn:hover,.icon-btn:focus-visible{color:var(--spark);border-color:var(--spark);box-shadow:none}
+}
