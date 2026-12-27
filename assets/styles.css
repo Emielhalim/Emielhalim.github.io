@@ -187,7 +187,7 @@ img{max-width:100%}
   .hero-plate{border-radius:0;background:transparent}
   .hero-photo{height:auto;aspect-ratio:4/5;object-position:50% 6%}
   .hero-cap{position:static;padding:22px 20px 0;background:none}
-  .hero-cap .eyebrow{color:var(--accent);margin:0 0 12px;font-size:.66rem;letter-spacing:.16em}
+  .hero-cap .eyebrow{color:var(--accent);margin:0 0 12px;font-size:.62rem;letter-spacing:.12em}
   .hero-cap h1{color:var(--ink);font-size:clamp(1.95rem,8.2vw,2.6rem);max-width:none}
   .hero-cap h1 em{color:var(--accent)}
   .hero-role{color:var(--muted);font-size:.62rem;letter-spacing:.1em;margin-top:12px;max-width:none}
