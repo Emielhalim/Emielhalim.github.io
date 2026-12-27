@@ -828,3 +828,32 @@ img{max-width:100%}
   .project-row .art{aspect-ratio:16/10}
   .project-row .art__inner{align-items:flex-start}
 }
+
+/* ---------- pass 3: contrast and no hover-only content ---------- */
+
+/* Dark scheme: .btn{background:var(--surface)} was declared after .btn--primary, so the
+   primary button lost its fill and kept the dark ink colour - dark on dark. Win it back. */
+@media (prefers-color-scheme:dark){
+  .btn.btn--primary{background:var(--accent);border-color:var(--accent);color:#06211F}
+  .btn.btn--primary:hover{background:#93D8E2;border-color:#93D8E2}
+  .cta .btn.btn--primary{background:var(--spark);border-color:var(--spark);color:#07201F}
+  .cta .btn.btn--primary:hover{background:#84DBE5;border-color:#84DBE5}
+}
+
+/* Touch screens have no hover: the artwork is never dimmed and nothing waits for a tap. */
+@media (hover:none){
+  .work-card .art__inner{transform:none;filter:none;opacity:1}
+  .project-row .art__inner{transform:none;filter:none;opacity:1}
+  .art__hint{display:none}
+}
+@media (hover:hover){
+  .work-card .art__inner{transform:scale(.955);filter:saturate(.5) contrast(.98);opacity:.86}
+  .work-card:hover .art__inner,.work-card:focus-within .art__inner{transform:scale(1);filter:none;opacity:1}
+}
+
+/* keep the hover lift, lose the "disabled" look: the artwork stays readable at rest */
+@media (hover:hover){
+  .work-card .art__inner{transform:scale(.985);filter:saturate(.92);opacity:.97}
+  .work-card:hover .art__inner,.work-card:focus-within .art__inner{transform:scale(1);filter:none;opacity:1}
+  .project-row .art__inner{transform:none;filter:none;opacity:1}
+}
