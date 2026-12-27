@@ -4,8 +4,8 @@
    the cache is refreshed with it; offline, the cache answers. A new sw.js takes
    over immediately instead of waiting for every tab to close. */
 
-var CACHE = 'emiel-site-v3';
-var FONT_CACHE = 'emiel-fonts-v3';
+var CACHE = 'emiel-site-v4';
+var FONT_CACHE = 'emiel-fonts-v4';
 
 var PRECACHE = [
   './',
@@ -13,6 +13,7 @@ var PRECACHE = [
   'about.html',
   'projects.html',
   'project-employee-portal.html',
+  'project-recon.html',
   'project-home-lab.html',
   'contact.html',
   'assets/styles.css',

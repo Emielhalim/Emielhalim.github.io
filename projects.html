@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects | Emiel Halim Fahmy Saad</title>
-<meta name="description" content="The employee self-service portal prototype and the home lab: what Emiel Halim Fahmy Saad built, with what, and what it does.">
-<meta name="theme-color" content="#FBFBF9">
+<meta name="description" content="The employee self-service portal, the collections reconciliation tool, the reporting a collections floor runs on, and the home lab: what each one is, what Emiel did on it, and what came of it.">
+<meta name="theme-color" content="#F6F5F1">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Emiel Saad">
@@ -15,10 +15,10 @@
 <meta name="author" content="Emiel Halim Fahmy Saad">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Projects | Emiel Halim Fahmy Saad">
-<meta property="og:description" content="The employee self-service portal prototype and the home lab: what Emiel Halim Fahmy Saad built, with what, and what it does.">
+<meta property="og:description" content="The employee self-service portal, the collections reconciliation tool, the reporting a collections floor runs on, and the home lab: what each one is, what Emiel did on it, and what came of it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <script>document.documentElement.classList.add('js-anim');</script>
 </head>
@@ -27,40 +27,188 @@
 
 <header class="site-head">
   <div class="wrap">
-    <a class="mark" href="index.html">Emiel Saad <span>· Cairo</span></a>
+    <a class="mark" href="index.html"><span class="dot" aria-hidden="true"></span>Emiel Saad <span>· Cairo</span></a>
     <nav class="nav" aria-label="Sections">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="projects.html" aria-current="page">Projects</a>
       <a href="contact.html">Contact</a>
+      <a class="nav-cv" data-cv hidden href="assets/cv/Emiel%20Halim%20Fahmy%20Saad%20-%20Updated%20CV.pdf" download="Emiel Halim Fahmy Saad - Updated CV.pdf">Download CV</a>
     </nav>
   </div>
   <div class="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
-
   <div class="wrap">
     <div class="page-head">
       <p class="eyebrow">Projects</p>
-      <h1>Two things I built and keep running</h1>
-      <p class="lede">The prototype I built to learn the rest of the stack, and the lab where the systems side of my learning happens.</p>
+      <h1>Work I've done, and what came of it</h1>
+      <p class="lede">
+        Four sides of the same job: an internal tool, the reporting a floor runs on, a portal I built on my own time,
+        and the lab behind the systems. Each one says what it is, what I did on it, and what came of it.
+      </p>
     </div>
 
-    <div class="cards reveal">
-      <article class="card">
-        <span class="tag">Prototype</span>
-        <h2><a href="project-employee-portal.html">Employee Self-Service Portal</a></h2>
-        <p>A role-based employee self-service portal for a collections call centre: eight roles, one single-page front end, working flows for attendance, leave, HR letters and IT ticketing.</p>
-        <div class="card-foot"><span>HTML · JavaScript · Mock data</span><span class="more">Read more &rarr;</span></div>
+    <section class="section section--flush" aria-labelledby="list-h">
+      <div class="section-head reveal">
+        <h2 id="list-h">The projects</h2>
+        <p class="aside">New work gets added here the same way: what it is, what I did, what came of it.</p>
+      </div>
+      <article class="project-row reveal">
+        <div class="art art--wide">
+          <div class="art__inner">
+              <div class="mock">
+                <div class="mock__bar"><i></i><i></i><i></i><span>employee self service</span></div>
+                <div class="mock__body">
+                  <div class="chips"><span class="on">Attendance</span><span>Leave</span><span>HR letters</span><span>IT tickets</span></div>
+                  <div class="flow">
+                    <div><b></b>Leave request<em>sent</em></div>
+                    <div><b></b>Team leader<em>approves</em></div>
+                    <div><b></b>HR letter<em>issued</em></div>
+                    <div><b></b>IT ticket<em>queued</em></div>
+                    <div><b></b>Pay screen<em>modelled</em></div>
+                  </div>
+                  <div class="mock__foot"><span>8 roles</span><span>1 front end</span></div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="tags"><span class="tag">Prototype</span><span class="tag tag--soft">Under review</span></div>
+          <h2><a href="project-employee-portal.html">Employee self-service portal</a></h2>
+          <dl class="tri tri--wide">
+            <div><dt>What it is</dt><dd>A role-based employee self-service portal for a collections call centre: eight roles from agent through team leader to operations, HR and IT, all served by one front end with no backend.</dd></div>
+            <div><dt>What I did</dt><dd>Designed the flows and built it myself: attendance check-in, leave requests with a manager approval chain, HR letters, IT support tickets, and the KPI, commission and salary model behind the pay screen.</dd></div>
+            <div><dt>What came of it</dt><dd>Under internal review at my employer, so there is no public link yet. It is also the project that turned me from someone who builds spreadsheets into someone who ships software.</dd></div>
+          </dl>
+          <div class="foot">
+            <ul class="stack"><li>HTML</li><li>JavaScript</li><li>No framework</li><li>Installable PWA</li></ul>
+            <a class="more" href="project-employee-portal.html">Read the case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+        </div>
       </article>
-      <article class="card">
-        <span class="tag">Home lab</span>
-        <h2><a href="project-home-lab.html">Windows Server, Active Directory, Linux and routing</a></h2>
-        <p>The environment I build, configure and keep running on my own hardware: Windows Server, Active Directory, Pop!_OS and Kali, and routed networks.</p>
-        <div class="card-foot"><span>Self-directed</span><span class="more">Read more &rarr;</span></div>
+      <article class="project-row reveal">
+        <div class="art art--wide">
+          <div class="art__inner">
+              <div class="mock mock--sheet">
+                <div class="mock__bar"><i></i><i></i><i></i><span>daily recon</span></div>
+                <div class="mock__body">
+                  <div class="sheet">
+                    <div class="sheet__row sheet__head"><span>account</span><span>paid</span><span>check</span></div>
+                    <div class="sheet__row"><span>AE-1042</span><span>1,240</span><em class="ok">ok</em></div>
+                    <div class="sheet__row"><span>AE-1188</span><span>860</span><em class="ok">ok</em></div>
+                    <div class="sheet__row"><span>AE-1204</span><span>2,100</span><em class="brk">break</em></div>
+                    <div class="sheet__row"><span>AE-1250</span><span>415</span><em class="ok">ok</em></div>
+                    <div class="sheet__row"><span>AE-1301</span><span>&mdash;</span><em class="brk">missing</em></div>
+                  </div>
+                  <div class="sheet__foot"><span>matched 3</span><span>breaks 2</span><span>total 4,615</span></div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="tags"><span class="tag">Internal tool</span><span class="tag tag--soft">In progress</span></div>
+          <h2><a href="project-recon.html">Collections reconciliation tool</a></h2>
+          <dl class="tri tri--wide">
+            <div><dt>What it is</dt><dd>A daily reconciliation workbook for a collections operation. Paste the day's payment and portfolio files into it and it matches accounts, flags the breaks and totals the recovery, with no macro and no database.</dd></div>
+            <div><dt>What I did</dt><dd>Built it in Excel on formulas alone, so it survives any desk and any IT policy: the matching, the checks that catch a bad paste before it reaches the totals, and a layout that follows the sheet the team already worked in.</dd></div>
+            <div><dt>What came of it</dt><dd>It replaced the manual reconciliation I was doing by hand every day. The current version is v5; I am testing it across a full month before offering it to small collection desks, with a one-page offer in Arabic and English ready to go.</dd></div>
+          </dl>
+          <div class="foot">
+            <ul class="stack"><li>Excel</li><li>Formulas</li><li>No macros</li></ul>
+            <a class="more" href="project-recon.html">Read the case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+        </div>
       </article>
-    </div>
+      <article class="project-row reveal">
+        <div class="art art--wide">
+          <div class="art__inner">
+              <div class="mock mock--dark">
+                <div class="mock__bar"><i></i><i></i><i></i><span>collections reporting</span></div>
+                <div class="mock__body">
+                  <div class="kpis">
+                    <div class="kpi"><b>47k+</b><span>accounts</span></div>
+                    <div class="kpi"><b>3</b><span>buckets</span></div>
+                    <div class="kpi"><b>5</b><span>reports</span></div>
+                  </div>
+                  <div class="chart">
+                    <div class="bars"><i style="height:38%"></i><i style="height:54%"></i><i style="height:46%"></i><i style="height:72%"></i><i style="height:63%"></i><i style="height:88%"></i><i style="height:76%"></i><i style="height:96%"></i></div>
+                  </div>
+                  <div class="mock__foot mock__foot--dark"><span>portfolio</span><span>recovery</span><span>sla</span></div>
+                </div>
+              </div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="tags"><span class="tag">Reporting</span><span class="tag tag--soft">In use at work</span></div>
+          <h2><a href="project-collections.html">Collections reporting and dashboards</a></h2>
+          <dl class="tri tri--wide">
+            <div><dt>What it is</dt><dd>The reporting a collections floor runs on: portfolio distribution across priority buckets, collection rate against target, recovery trend, payment arrangements and SLA breaches.</dd></div>
+            <div><dt>What I did</dt><dd>Built the automated PivotTables and dynamic reporting sheets the team uses to allocate portfolios, and the tracking dashboards for recovery rates, engagement trends and target attainment.</dd></div>
+            <div><dt>What came of it</dt><dd>The team uses them to allocate portfolios and to report performance against SLA. The version shown here is a rebuild on dummy data, with the chart values marked as sample.</dd></div>
+          </dl>
+          <div class="foot">
+            <ul class="stack"><li>Excel</li><li>PivotTables</li><li>Power Query</li><li>Power BI</li></ul>
+            <a class="more" href="project-collections.html">Read the case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project-row reveal">
+        <div class="art art--wide">
+          <div class="art__inner">
+              <svg class="topo" viewBox="0 0 240 150" aria-hidden="true">
+                <path class="ln" d="M120 30 V52"/>
+                <path class="ln" d="M120 52 H44 V70"/>
+                <path class="ln" d="M120 52 H196 V70"/>
+                <path class="ln" d="M44 96 V118"/>
+                <path class="ln" d="M196 96 V118"/>
+                <rect class="nd nd-core" x="98" y="14" width="44" height="16" rx="4"/>
+                <text x="120" y="24.5" text-anchor="middle" fill="#fff">ROUTER</text>
+                <rect class="nd" x="20" y="70" width="48" height="16" rx="4"/>
+                <text x="44" y="80.5" text-anchor="middle">WS SERVER</text>
+                <rect class="nd" x="172" y="70" width="48" height="16" rx="4"/>
+                <text x="196" y="80.5" text-anchor="middle">AD · DNS</text>
+                <rect class="nd" x="12" y="118" width="40" height="14" rx="4"/>
+                <text x="32" y="127.5" text-anchor="middle">POP!_OS</text>
+                <rect class="nd" x="66" y="118" width="34" height="14" rx="4"/>
+                <text x="83" y="127.5" text-anchor="middle">KALI</text>
+                <rect class="nd" x="150" y="118" width="46" height="14" rx="4"/>
+                <text x="173" y="127.5" text-anchor="middle">WIN 11</text>
+                <rect class="nd" x="206" y="118" width="28" height="14" rx="4"/>
+                <text x="220" y="127.5" text-anchor="middle">LAB</text>
+                <circle class="pulse" cx="120" cy="52" r="2.6"/>
+              </svg>
+          </div>
+        </div>
+        <div class="body">
+          <div class="tags"><span class="tag">Home lab</span><span class="tag tag--soft">Ongoing</span></div>
+          <h2><a href="project-home-lab.html">Windows Server, AD and a routed network</a></h2>
+          <dl class="tri tri--wide">
+            <div><dt>What it is</dt><dd>A lab on my own hardware: Windows Server, Active Directory and DNS, Windows 11 and Linux clients (Pop!_OS and Kali), and the routing between them.</dd></div>
+            <div><dt>What I did</dt><dd>Installed and configured every piece, then kept breaking it on purpose: domain joins, DNS records, routing, and the fixes that follow.</dd></div>
+            <div><dt>What came of it</dt><dd>It is where the systems side of my learning happens, and why I can talk about desktop and server support from practice rather than from a course.</dd></div>
+          </dl>
+          <div class="foot">
+            <ul class="stack"><li>Windows Server</li><li>Active Directory</li><li>Linux</li><li>TCP/IP</li></ul>
+            <a class="more" href="project-home-lab.html">Read the case <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="cta reveal" aria-labelledby="cta-h">
+      <div>
+        <h2 id="cta-h">Need someone who picks the work up and gets into it?</h2>
+        <p>
+          Open to IT support and systems roles, to collections and accounts-receivable operations, and to building
+          tools like these for a team. Helwan, Cairo; open to the Gulf or elsewhere, and able to relocate within 30 days.
+        </p>
+      </div>
+      <div class="actions">
+        <a class="btn btn--primary" href="mailto:emielehalim18@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Email me</a>
+        <a class="btn" data-cv hidden href="assets/cv/Emiel%20Halim%20Fahmy%20Saad%20-%20Updated%20CV.pdf" download="Emiel Halim Fahmy Saad - Updated CV.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14"/></svg>Download CV</a>
+      </div>
+    </section>
 
     <div class="page-next">
       <div><span class="label">Back</span><a href="index.html">Home &rarr;</a></div>
@@ -72,7 +220,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <span>Emiel Halim Fahmy Saad</span>
-    <span>Helwan, Cairo, Egypt</span>
+    <span><a href="contact.html">Contact</a> · Helwan, Cairo, Egypt</span>
   </div>
 </footer>
 

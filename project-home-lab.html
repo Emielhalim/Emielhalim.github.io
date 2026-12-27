@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home Lab | Emiel Halim Fahmy Saad</title>
+<title>Home lab | Emiel Halim Fahmy Saad</title>
 <meta name="description" content="The home lab behind the skills: Windows Server, Active Directory, Pop!_OS and Kali, and routed networks, built and maintained on his own hardware.">
-<meta name="theme-color" content="#FBFBF9">
+<meta name="theme-color" content="#F6F5F1">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Emiel Saad">
@@ -14,11 +14,11 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
 <meta name="author" content="Emiel Halim Fahmy Saad">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Home Lab | Emiel Halim Fahmy Saad">
+<meta property="og:title" content="Home lab | Emiel Halim Fahmy Saad">
 <meta property="og:description" content="The home lab behind the skills: Windows Server, Active Directory, Pop!_OS and Kali, and routed networks, built and maintained on his own hardware.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <script>document.documentElement.classList.add('js-anim');</script>
 </head>
@@ -27,57 +27,89 @@
 
 <header class="site-head">
   <div class="wrap">
-    <a class="mark" href="index.html">Emiel Saad <span>· Cairo</span></a>
+    <a class="mark" href="index.html"><span class="dot" aria-hidden="true"></span>Emiel Saad <span>· Cairo</span></a>
     <nav class="nav" aria-label="Sections">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="projects.html" aria-current="page">Projects</a>
       <a href="contact.html">Contact</a>
+      <a class="nav-cv" data-cv hidden href="assets/cv/Emiel%20Halim%20Fahmy%20Saad%20-%20Updated%20CV.pdf" download="Emiel Halim Fahmy Saad - Updated CV.pdf">Download CV</a>
     </nav>
   </div>
   <div class="progress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
-
   <div class="wrap">
     <div class="page-head">
       <a class="back" href="projects.html">&larr; Projects</a>
-      <p class="eyebrow">Home lab</p>
+      <p class="eyebrow">Home lab · Ongoing</p>
       <h1>A lab I build, configure and keep running</h1>
       <p class="lede">
-        Self-directed practice on my own hardware. I build the environment, configure it and keep it running:
-        this is where the systems side of my learning happens.
+        Self-directed practice on my own hardware. I build the environment, configure it and keep it running: this is
+        where the systems side of my learning happens.
       </p>
     </div>
 
+    <section class="tri-band reveal" aria-label="Summary">
+      <div class="tri-cell"><dt>What it is</dt><dd>A lab on my own hardware: Windows Server, Active Directory and DNS, Windows 11 and Linux clients (Pop!_OS and Kali), and the routing between them.</dd></div>
+      <div class="tri-cell"><dt>What I did</dt><dd>Installed and configured every piece, then kept breaking it on purpose: domain joins, DNS records, routing, and the fixes that follow.</dd></div>
+      <div class="tri-cell"><dt>What came of it</dt><dd>It is where the systems side of my learning happens, and why I can talk about desktop and server support from practice rather than from a course.</dd></div>
+    </section>
+
     <section class="row reveal" aria-labelledby="inside">
       <h2 id="inside">What's in it</h2>
-      <dl class="lab stagger">
-        <div><dt>Windows Server</dt><dd>Installed, configured and maintained in the lab.</dd></div>
-        <div><dt>Active Directory</dt><dd>Configured and administered hands-on in the lab.</dd></div>
-        <div><dt>Linux: Pop!_OS and Kali</dt><dd>Installed and configured on my own hardware.</dd></div>
-        <div><dt>Network routing</dt><dd>Routing environments built and maintained as practice.</dd></div>
-      </dl>
+      <div>
+        <dl class="lab stagger">
+          <div><dt>Windows Server</dt><dd>Installed, configured and maintained in the lab.</dd></div>
+          <div><dt>Active Directory</dt><dd>Configured and administered hands-on in the lab.</dd></div>
+          <div><dt>Linux: Pop!_OS and Kali</dt><dd>Installed and configured on my own hardware.</dd></div>
+          <div><dt>Network routing</dt><dd>Routing environments built and maintained as practice.</dd></div>
+        </dl>
+        <figure class="diagram" style="max-width:560px">
+          <svg class="topo" viewBox="0 0 240 150" role="img" aria-label="Simplified lab layout: a router feeding a Windows Server host, a domain controller and DNS, and a Windows 11 machine, with Pop!_OS and Kali alongside.">
+            <path class="ln" d="M120 30 V52"/>
+            <path class="ln" d="M120 52 H44 V70"/>
+            <path class="ln" d="M120 52 H196 V70"/>
+            <path class="ln" d="M44 96 V118"/>
+            <path class="ln" d="M196 96 V118"/>
+            <rect class="nd nd-core" x="98" y="14" width="44" height="16" rx="4"/>
+            <text x="120" y="24.5" text-anchor="middle" fill="#fff">ROUTER</text>
+            <rect class="nd" x="20" y="70" width="48" height="16" rx="4"/>
+            <text x="44" y="80.5" text-anchor="middle">WS SERVER</text>
+            <rect class="nd" x="172" y="70" width="48" height="16" rx="4"/>
+            <text x="196" y="80.5" text-anchor="middle">AD · DNS</text>
+            <rect class="nd" x="12" y="118" width="40" height="14" rx="4"/>
+            <text x="32" y="127.5" text-anchor="middle">POP!_OS</text>
+            <rect class="nd" x="66" y="118" width="34" height="14" rx="4"/>
+            <text x="83" y="127.5" text-anchor="middle">KALI</text>
+            <rect class="nd" x="150" y="118" width="46" height="14" rx="4"/>
+            <text x="173" y="127.5" text-anchor="middle">WIN 11</text>
+            <rect class="nd" x="206" y="118" width="28" height="14" rx="4"/>
+            <text x="220" y="127.5" text-anchor="middle">LAB</text>
+            <circle class="pulse" cx="120" cy="52" r="2.6"/>
+          </svg>
+          <figcaption>Lab layout, simplified.</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="row reveal" aria-labelledby="why">
       <h2 id="why">Why it exists</h2>
       <div class="prose stagger">
         <p>
-          Three years of customer operations taught me how to find a problem and see it through. The lab is where
-          I do the same with the machine itself: install it, break it, fix it, document what happened.
+          Three years of customer operations taught me how to find a problem and see it through. The lab is where I do
+          the same with the machine itself: install it, break it, fix it, document what happened.
         </p>
         <p>
-          It sits underneath the skills list on my <a href="about.html#skills">about page</a>, and it is the reason
-          I am looking for <a href="contact.html">desktop support, IT technician, field support and systems
-          administration</a> work.
+          It sits underneath the skills list on my <a href="about.html#skills">about page</a>, and it is why I apply
+          for <a href="contact.html">IT support and systems</a> work as well as operations roles.
         </p>
       </div>
     </section>
 
     <div class="page-next">
-      <div><span class="label">Also</span><a href="project-employee-portal.html">Employee Self-Service Portal &rarr;</a></div>
+      <div><span class="label">Also</span><a href="project-employee-portal.html">Employee self-service portal &rarr;</a></div>
       <div><span class="label">Back</span><a href="projects.html">All projects</a></div>
     </div>
   </div>
@@ -86,7 +118,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <span>Emiel Halim Fahmy Saad</span>
-    <span>Helwan, Cairo, Egypt</span>
+    <span><a href="contact.html">Contact</a> · Helwan, Cairo, Egypt</span>
   </div>
 </footer>
 
