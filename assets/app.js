@@ -97,18 +97,7 @@
     }
   }
 
-  /* ---- CV slot: shown only if the PDF is there ---- */
-  var cvs = document.querySelectorAll('[data-cv]');
-  if (cvs.length) {
-    fetch('assets/cv/Emiel%20Halim%20Fahmy%20Saad%20-%20Updated%20CV.pdf', { method: 'HEAD' }).then(function (r) {
-      if (!r || !r.ok) return;
-      for (var c2 = 0; c2 < cvs.length; c2++) {
-        cvs[c2].setAttribute('href', 'assets/cv/Emiel%20Halim%20Fahmy%20Saad%20-%20Updated%20CV.pdf');
-        cvs[c2].setAttribute('download', 'Emiel Halim Fahmy Saad - Updated CV.pdf');
-        cvs[c2].hidden = false;
-      }
-    }).catch(function () {});
-  }
+  /* ---- CV buttons now open the CVs page; nothing to patch here ---- */
 })();
 
 /* ---- installable app, offline copy, clean updates ---- */

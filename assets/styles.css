@@ -906,3 +906,34 @@ img{max-width:100%}
   .icon-btn{background:var(--panel-2);border-color:var(--panel-line);color:var(--panel-ink)}
   .icon-btn:hover,.icon-btn:focus-visible{color:var(--spark);border-color:var(--spark);box-shadow:none}
 }
+
+/* ---------- CVs page ---------- */
+.cv-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:820px){.cv-list{grid-template-columns:1fr}}
+.cv-card{
+  display:flex;flex-direction:column;gap:14px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,3vw,28px);
+  transition:transform .3s cubic-bezier(.22,.61,.36,1),box-shadow .3s ease,border-color .3s ease;
+}
+.cv-card:hover{transform:translateY(-3px);border-color:#CFD8D6;box-shadow:0 20px 44px -34px rgba(14,18,20,.6)}
+.cv-card__top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cv-card__num{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;color:var(--muted)}
+.cv-card h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.45rem,2.6vw,1.95rem);line-height:1.08;letter-spacing:-0.015em}
+.cv-card p{font-size:.94rem;color:var(--body);text-wrap:pretty}
+.cv-card .tri{margin-top:0}
+.cv-card .file{font-family:var(--mono);font-size:.7rem;letter-spacing:.02em;color:var(--muted)}
+.cv-card__foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:8px}
+.cv-card__foot .btn--ghost{font-size:.8rem}
+.cv-note{margin-top:clamp(20px,3vw,28px);font-size:.9rem;color:var(--muted);max-width:62ch;text-wrap:pretty}
+.cv-note a{color:var(--accent)}
+@media (hover:none){.cv-card:hover{transform:none;box-shadow:none}}
+@media (prefers-reduced-motion:reduce){.cv-card{transition:none}}
+@media (prefers-color-scheme:dark){
+  .cv-card{background:var(--panel-2);border-color:var(--panel-line)}
+  .cv-card:hover{border-color:#2E3B40;box-shadow:none}
+  .cv-card h2{color:var(--panel-ink)}
+  .cv-card p{color:var(--panel-body)}
+  .cv-card__num,.cv-card .file,.cv-note{color:var(--panel-muted)}
+  .cv-note a{color:var(--spark)}
+}
