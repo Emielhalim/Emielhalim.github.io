@@ -12,6 +12,7 @@ var PRECACHE = [
   'index.html',
   'about.html',
   'projects.html',
+  'cvs.html',
   'project-employee-portal.html',
   'project-recon.html',
   'project-home-lab.html',
