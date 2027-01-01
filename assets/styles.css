@@ -830,13 +830,13 @@ img{max-width:100%}
   color:var(--accent);background:var(--accent-soft);border-radius:5px;padding:4px 8px;
 }
 
-/* ---------- mobile header: keep the section links, drop the CV button ---------- */
+/* ---------- mobile header: keep the section links and the CVs link ---------- */
 @media (max-width:860px){
   .site-head .wrap{gap:12px}
   .nav{gap:12px;overflow-x:auto;scrollbar-width:none}
   .nav::-webkit-scrollbar{display:none}
   .nav a:not(.nav-cv){display:inline-flex;font-size:.72rem;letter-spacing:.02em;white-space:nowrap}
-  .nav .nav-cv{display:none}
+  .nav .nav-cv{display:inline-flex;font-size:.7rem;letter-spacing:.02em;padding:5px 11px;white-space:nowrap}
   .mark{font-size:.7rem;letter-spacing:.1em}
 }
 
